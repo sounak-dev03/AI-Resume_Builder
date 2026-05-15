@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Resume Analyzer</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-white min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="flex items-center justify-between px-8 py-5 border-b border-gray-800">
+    <h1 class="text-2xl font-bold text-blue-500">
+      AI Resume Analyzer
+    </h1>
+
+    <button class="bg-blue-600 hover:bg-blue-700 px-5 py-2 rounded-lg font-medium transition">
+      Login
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+
+      <!-- Left Content -->
+      <div>
+        <h2 class="text-5xl font-extrabold leading-tight mb-6">
+          Analyze Your Resume Using
+          <span class="text-blue-500">AI</span>
+        </h2>
+
+        <p class="text-gray-400 text-lg mb-8">
+          Upload your resume and get ATS score, missing skills,
+          improvement suggestions, and interview questions instantly.
+        </p>
+
+        <div class="flex gap-4">
+          <button class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-xl font-semibold transition">
+            Get Started
+          </button>
+
+          <button class="border border-gray-700 hover:border-gray-500 px-6 py-3 rounded-xl font-semibold transition">
+            Learn More
+          </button>
+        </div>
+      </div>
+
+      <!-- Upload Card -->
+      <div class="bg-gray-900 border border-gray-800 rounded-3xl p-8 shadow-2xl">
+
+        <h3 class="text-2xl font-bold mb-6 text-center">
+          Upload Resume
+        </h3>
+
+        <!-- Upload Box -->
+        <label class="border-2 border-dashed border-gray-700 hover:border-blue-500 transition rounded-2xl p-10 flex flex-col items-center justify-center cursor-pointer">
+
+          <svg xmlns="http://www.w3.org/2000/svg"
+               class="w-16 h-16 text-blue-500 mb-4"
+               fill="none"
+               viewBox="0 0 24 24"
+               stroke="currentColor">
+
+            <path stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M7 16a4 4 0 01-.88-7.903A5 5 0 0115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"/>
+          </svg>
+
+          <p class="text-lg font-semibold mb-2">
+            Click to Upload Resume
+          </p>
+
+          <p class="text-gray-400 text-sm">
+            PDF only • Max 5MB
+          </p>
+
+          <input type="file" class="hidden"/>
+        </label>
+
+        <!-- Analyze Button -->
+        <button class="w-full mt-6 bg-blue-600 hover:bg-blue-700 py-3 rounded-xl text-lg font-semibold transition">
+          Analyze Resume
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Features Section -->
+  <section class="max-w-6xl mx-auto px-6 pb-20">
+
+    <h2 class="text-4xl font-bold text-center mb-14">
+      Features
+    </h2>
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Card 1 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:scale-105 transition">
+
+        <div class="text-blue-500 text-4xl mb-4">
+          📊
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          ATS Score
+        </h3>
+
+        <p class="text-gray-400">
+          Get an AI-generated ATS compatibility score for your resume.
+        </p>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:scale-105 transition">
+
+        <div class="text-blue-500 text-4xl mb-4">
+          🚀
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          Skill Suggestions
+        </h3>
+
+        <p class="text-gray-400">
+          Discover missing skills and technologies recruiters expect.
+        </p>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="bg-gray-900 border border-gray-800 rounded-2xl p-6 hover:scale-105 transition">
+
+        <div class="text-blue-500 text-4xl mb-4">
+          💡
+        </div>
+
+        <h3 class="text-xl font-bold mb-3">
+          AI Feedback
+        </h3>
+
+        <p class="text-gray-400">
+          Receive personalized improvement suggestions instantly.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
